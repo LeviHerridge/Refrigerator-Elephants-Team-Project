@@ -15,7 +15,7 @@ namespace OOP_TEAM_PROJECT
             ClientSize = new Size(300, 120);
             StartPosition = FormStartPosition.CenterParent;
             string exePath = string.Empty;
-            
+
             if (branchName == "Levi's-Branch")
             {
                 exePath = @"C:\Users\levih\source\repos\OOP-TEAM-PROJECT\Levi's-Branch\OOP-Project-Bakery-POS-System.exe";
@@ -26,7 +26,7 @@ namespace OOP_TEAM_PROJECT
             }
             else if (branchName == "Dakota's-Branch")
             {
-                 exePath = @"C:\Users\levih\source\repos\OOP-TEAM-PROJECT\Dakota's-Branch\OOP-Project-Bakery-POS-System.exe";
+                exePath = @"C:\Users\ttvdr\Downloads\ch13\Olive prototype\Olive prototype\bin\Debug\net10.0-windows\Olive prototype.exe";
             }
 
             try
@@ -47,6 +47,18 @@ namespace OOP_TEAM_PROJECT
                 MessageBox.Show("Error opening branch directory: " + ex.Message);
             }
             Close();
+        }
+
+        private void InitializeComponent()
+        {
+            SuspendLayout();
+            // 
+            // frmBranch
+            // 
+            ClientSize = new Size(278, 244);
+            Name = "frmBranch";
+            ResumeLayout(false);
+
         }
     }
 }
